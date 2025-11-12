@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="100%" height="100%" fill="#061223"/>
+  <g fill="#9be7c4" opacity="0.95">
+    <rect x="90" y="140" width="220" height="180" rx="8"/>
+    <rect x="290" y="100" width="220" height="220" rx="8"/>
+    <rect x="490" y="140" width="120" height="180" rx="8"/>
+  </g>
+  <text x="50%" y="36" fill="#6ee7b7" font-size="22" text-anchor="middle" font-family="Arial">Prefab Cabins</text>
+</svg>
